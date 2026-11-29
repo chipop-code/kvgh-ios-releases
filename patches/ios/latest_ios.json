@@ -1,0 +1,8 @@
+{
+  "platform": "IOS",
+  "version": "1.0.13",
+  "build_number": 1,
+  "patch_file": "kvgh_ios_patch_v1.0.13_b1.kvghp",
+  "patch_sha256": "c2b5477063424d0f22dd051c27abf893ccc98adc817df381adce9819a6545a54",
+  "updated_at": 1795942581
+}
